@@ -51,7 +51,7 @@
     <script src="script.js"></script>
     <script>
     (function () {
-        var chapters = { '1': { total: 7, title: 'Capítulo 1 — O Despertar' }, '2': { total: 8, title: 'Capítulo 2 — O Mundo sob o Véu' } };
+        var chapters = { '1': { total: 7, title: 'Capítulo 1 — O Despertar' }, '2': { total: 8, title: 'Capítulo 2 — O Mundo sob o Véu' }, '3': { total: 18, title: 'Capítulo 3 — Lira, a que navega fora do Pulso' } };
         var cap = new URLSearchParams(location.search).get('cap') || '1';
         if (!chapters[cap]) cap = '1';
         var total = chapters[cap].total, page = 1;
