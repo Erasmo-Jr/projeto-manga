@@ -679,3 +679,14 @@ body.dark-mode .page-counter {
         padding: 10px 16px;
     }
 }
+
+/* Centralização da apresentação: artes e título alinhados no centro */
+.page-header {
+    flex-wrap: nowrap;
+}
+
+@media (max-width: 900px) {
+    .page-header {
+        flex-wrap: wrap;
+    }
+}
