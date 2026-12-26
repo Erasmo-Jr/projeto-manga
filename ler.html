@@ -3,14 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Capítulo 1 — Projeto Mangá</title>
+    <title id="pageTitle">Capítulo 1 — Projeto Mangá</title>
     <link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
     <div class="container">
         <header class="page-header simple">
             <div class="header-content">
-                <h1 class="hero-title">Capítulo 1 — O Despertar</h1>
+                <h1 class="hero-title" id="chapterTitle">Capítulo 1 — O Despertar</h1>
                 <p class="intro-text">Clique na página para ampliar em tela cheia. Avance pelo lado direito ou seta →, volte pelo lado esquerdo ou ←.</p>
             </div>
         </header>
@@ -51,15 +51,21 @@
     <script src="script.js"></script>
     <script>
     (function () {
-        var total = 7, page = 1;
+        var chapters = { '1': { total: 7, title: 'Capítulo 1 — O Despertar' }, '2': { total: 8, title: 'Capítulo 2 — O Mundo sob o Véu' } };
+        var cap = new URLSearchParams(location.search).get('cap') || '1';
+        if (!chapters[cap]) cap = '1';
+        var total = chapters[cap].total, page = 1;
+        document.getElementById('chapterTitle').textContent = chapters[cap].title;
+        document.getElementById('pageTitle').textContent = chapters[cap].title + ' — Projeto Mangá';
+        document.getElementById('readerEnd').textContent = 'Fim do Capítulo ' + cap + '.';
         var img = document.getElementById('readerImage'),
             counter = document.getElementById('pageCounter'),
             end = document.getElementById('readerEnd'),
             btnNext = document.getElementById('btnNext'),
             btnPrev = document.getElementById('btnPrev');
         function render() {
-            img.src = 'Imagens/capitulo-1/pagina-' + page + '.webp';
-            img.alt = 'Immunis Capítulo 1, página ' + page;
+            img.src = 'Imagens/capitulo-' + cap + '/pagina-' + page + '.webp';
+            img.alt = 'Immunis Capítulo ' + cap + ', página ' + page;
             counter.textContent = 'Página ' + page + ' de ' + total;
             btnNext.disabled = page >= total;
             btnPrev.disabled = page <= 1;
@@ -68,7 +74,7 @@
             document.getElementById('fsCounter').textContent = 'Página ' + page + ' de ' + total;
             if (page < total) {
                 var pre = new Image();
-                pre.src = 'Imagens/capitulo-1/pagina-' + (page + 1) + '.webp';
+                pre.src = 'Imagens/capitulo-' + cap + '/pagina-' + (page + 1) + '.webp';
             }
         }
         function next() { if (page < total) { page++; render(); window.scrollTo({ top: 0, behavior: 'smooth' }); } }
