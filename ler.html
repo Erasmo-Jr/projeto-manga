@@ -4,14 +4,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Capítulo 1 — Projeto Mangá</title>
-    <link rel="stylesheet" href="style.css?v=3">
+    <link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
     <div class="container">
         <header class="page-header simple">
             <div class="header-content">
                 <h1 class="hero-title">Capítulo 1 — O Despertar</h1>
-                <p class="intro-text">Avance clicando no lado direito da página ou usando a seta → do teclado. Para voltar, clique no lado esquerdo ou use ←.</p>
+                <p class="intro-text">Clique na página para ampliar em tela cheia. Avance pelo lado direito ou seta →, volte pelo lado esquerdo ou ←.</p>
             </div>
         </header>
 
@@ -19,6 +19,7 @@
             <div class="reader-stage">
                 <img id="readerImage" src="Imagens/capitulo-1/pagina-1.webp" alt="Immunis Capítulo 1, página 1">
                 <button class="reader-zone right" id="zoneNext" type="button" aria-label="Próxima página"></button>
+                <button class="reader-zone center" id="zoneZoom" type="button" aria-label="Ampliar página"></button>
                 <button class="reader-zone left" id="zonePrev" type="button" aria-label="Página anterior"></button>
             </div>
             <div class="reader-controls">
@@ -35,6 +36,14 @@
             <a href="bibliografia.html">Bibliografia</a>
             <a href="base-universo.html">Base do Universo</a>
         </nav>
+    </div>
+
+    <div class="reader-fullscreen" id="readerFullscreen" hidden>
+        <img id="fullscreenImage" alt="Página ampliada do Capítulo 1">
+        <button class="fs-close" id="fsClose" type="button" aria-label="Fechar ampliação">✕</button>
+        <button class="fs-nav fs-prev" id="fsPrev" type="button" aria-label="Página anterior">‹</button>
+        <button class="fs-nav fs-next" id="fsNext" type="button" aria-label="Próxima página">›</button>
+        <span class="fs-counter" id="fsCounter"></span>
     </div>
 
     <button id="themeToggle" class="theme-toggle fixed" type="button">Modo escuro</button>
@@ -55,6 +64,8 @@
             btnNext.disabled = page >= total;
             btnPrev.disabled = page <= 1;
             end.hidden = page < total;
+            document.getElementById('fullscreenImage').src = img.src;
+            document.getElementById('fsCounter').textContent = 'Página ' + page + ' de ' + total;
             if (page < total) {
                 var pre = new Image();
                 pre.src = 'Imagens/capitulo-1/pagina-' + (page + 1) + '.webp';
@@ -66,9 +77,18 @@
         btnPrev.addEventListener('click', prev);
         document.getElementById('zoneNext').addEventListener('click', next);
         document.getElementById('zonePrev').addEventListener('click', prev);
+        var fs = document.getElementById('readerFullscreen');
+        function openFs() { fs.hidden = false; document.body.style.overflow = 'hidden'; }
+        function closeFs() { fs.hidden = true; document.body.style.overflow = ''; }
+        document.getElementById('zoneZoom').addEventListener('click', openFs);
+        document.getElementById('fsClose').addEventListener('click', closeFs);
+        document.getElementById('fsNext').addEventListener('click', next);
+        document.getElementById('fsPrev').addEventListener('click', prev);
+        fs.addEventListener('click', function (e) { if (e.target === fs) closeFs(); });
         document.addEventListener('keydown', function (e) {
             if (e.key === 'ArrowRight') next();
             else if (e.key === 'ArrowLeft') prev();
+            else if (e.key === 'Escape' && !fs.hidden) closeFs();
         });
         render();
     })();
