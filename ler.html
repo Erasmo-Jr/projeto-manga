@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ler Capítulo 1 — Immunis</title><link rel="stylesheet" href="style.css"></head><body>
+<nav class="main-nav" aria-label="Navegação principal">
+  <a class="" href="index.html">Apresentação</a>
+  <a class="active" href="capitulos.html">Capítulos</a>
+  <a class="" href="bibliografia.html">Bibliografias</a>
+  <a class="" href="base-universo.html">Base do Mundo</a>
+</nav>
+<div class="container">
+<header class="hero"><h1 class="hero-title">Capítulo 1 — O Despertar</h1>
+<p class="reading-hint">Leitura de mangá: avance para a <strong>esquerda</strong> — clique no lado esquerdo da página ou use a seta ← do teclado. Para voltar, clique no lado direito ou use →.</p></header>
+<div class="reader-wrap">
+<div class="reader-stage">
+<img id="readerImage" src="Imagens/capitulo-1/pagina-1.webp" alt="Immunis Capítulo 1, página 1">
+<button class="reader-zone left" id="zoneNext" type="button" aria-label="Próxima página">Próxima</button>
+<button class="reader-zone right" id="zonePrev" type="button" aria-label="Página anterior">Anterior</button>
+</div>
+<div class="reader-controls">
+<button id="btnNext" type="button">← Próxima</button>
+<span class="page-counter" id="pageCounter">Página 1 de 7</span>
+<button id="btnPrev" type="button">Anterior →</button>
+</div>
+<p id="readerEnd" class="reading-hint" hidden>Fim do capítulo 1. <a href="capitulos.html">Voltar aos capítulos</a></p>
+</div>
+<script>
+(function(){
+ var total=7,page=1;
+ var img=document.getElementById('readerImage'),counter=document.getElementById('pageCounter'),end=document.getElementById('readerEnd');
+ var btnNext=document.getElementById('btnNext'),btnPrev=document.getElementById('btnPrev');
+ function render(){
+  img.src='Imagens/capitulo-1/pagina-'+page+'.webp';
+  img.alt='Immunis Capítulo 1, página '+page;
+  counter.textContent='Página '+page+' de '+total;
+  btnNext.disabled=page>=total; btnPrev.disabled=page<=1;
+  end.hidden=page<total;
+  if(page<total){var pre=new Image();pre.src='Imagens/capitulo-1/pagina-'+(page+1)+'.webp';}
+ }
+ function next(){if(page<total){page++;render();window.scrollTo({top:0,behavior:'smooth'});}}
+ function prev(){if(page>1){page--;render();window.scrollTo({top:0,behavior:'smooth'});}}
+ btnNext.addEventListener('click',next); btnPrev.addEventListener('click',prev);
+ document.getElementById('zoneNext').addEventListener('click',next);
+ document.getElementById('zonePrev').addEventListener('click',prev);
+ document.addEventListener('keydown',function(e){
+  if(e.key==='ArrowLeft')next();
+  else if(e.key==='ArrowRight')prev();
+ });
+ render();
+})();
+</script></div>
+<footer class="site-footer">Immunis — mangá em construção por Erasmo, Rick e Gabriele.</footer>
+<button id="themeToggle" class="theme-toggle fixed" type="button">Modo escuro</button>
+<button id="topButton" class="back-to-top" aria-label="Voltar ao topo">Topo</button>
+<script src="script.js"></script>
+</body></html>
