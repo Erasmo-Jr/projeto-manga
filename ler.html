@@ -11,20 +11,20 @@
         <header class="page-header simple">
             <div class="header-content">
                 <h1 class="hero-title">Capítulo 1 — O Despertar</h1>
-                <p class="intro-text">Leitura de mangá: avance para a esquerda — clique no lado esquerdo da página ou use a seta ← do teclado. Para voltar, clique no lado direito ou use →.</p>
+                <p class="intro-text">Avance clicando no lado direito da página ou usando a seta → do teclado. Para voltar, clique no lado esquerdo ou use ←.</p>
             </div>
         </header>
 
         <section class="chapter-card">
             <div class="reader-stage">
                 <img id="readerImage" src="Imagens/capitulo-1/pagina-1.webp" alt="Immunis Capítulo 1, página 1">
-                <button class="reader-zone left" id="zoneNext" type="button" aria-label="Próxima página"></button>
-                <button class="reader-zone right" id="zonePrev" type="button" aria-label="Página anterior"></button>
+                <button class="reader-zone right" id="zoneNext" type="button" aria-label="Próxima página"></button>
+                <button class="reader-zone left" id="zonePrev" type="button" aria-label="Página anterior"></button>
             </div>
             <div class="reader-controls">
-                <button id="btnNext" type="button">← Próxima</button>
+                <button id="btnPrev" type="button">← Anterior</button>
                 <span class="page-counter" id="pageCounter">Página 1 de 7</span>
-                <button id="btnPrev" type="button">Anterior →</button>
+                <button id="btnNext" type="button">Próxima →</button>
             </div>
             <p id="readerEnd" class="section-note" hidden>Fim do Capítulo 1.</p>
         </section>
@@ -67,8 +67,8 @@
         document.getElementById('zoneNext').addEventListener('click', next);
         document.getElementById('zonePrev').addEventListener('click', prev);
         document.addEventListener('keydown', function (e) {
-            if (e.key === 'ArrowLeft') next();
-            else if (e.key === 'ArrowRight') prev();
+            if (e.key === 'ArrowRight') next();
+            else if (e.key === 'ArrowLeft') prev();
         });
         render();
     })();
