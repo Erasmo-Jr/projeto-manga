@@ -51,7 +51,7 @@
     <script src="script.js"></script>
     <script>
     (function () {
-        var chapters = { '1': { total: 11, title: 'Capítulo 1 — O Despertar' }, '2': { total: 8, title: 'Capítulo 2 — O Mundo sob o Véu' }, '3': { total: 38, title: 'Capítulo 3 — Lira, a que navega fora do Pulso' }, '4': { total: 40, title: 'Capítulo 4 — Endre, o Punho de Aço' }, '5': { total: 24, title: 'Capítulo 5 — Rick, o Nexus' }, '6': { total: 44, title: 'Capítulo 6 — Como três tempestades viram um mar' } };
+        var chapters = { '1': { total: 11, title: 'Capítulo 1 — O Despertar' }, '2': { total: 8, title: 'Capítulo 2 — O Mundo sob o Véu' }, '3': { total: 39, title: 'Capítulo 3 — Lira, a que navega fora do Pulso' }, '4': { total: 40, title: 'Capítulo 4 — Endre, o Punho de Aço' }, '5': { total: 24, title: 'Capítulo 5 — Rick, o Nexus' }, '6': { total: 44, title: 'Capítulo 6 — Como três tempestades viram um mar' } };
         var cap = new URLSearchParams(location.search).get('cap') || '1';
         if (!chapters[cap]) cap = '1';
         var total = chapters[cap].total, page = 1;
