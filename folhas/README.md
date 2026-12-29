@@ -1,0 +1,37 @@
+# Folhas de referência oficiais do Immunis
+
+Fonte oficial das folhas de personagem, clã e lugar. Antes de desenhar ou corrigir, consultar a folha vigente e nunca inventar roupa ou estilo salvo. Folha antiga ou imagem de referência não substitui a oficial.
+
+## Protagonistas
+- Endre: endre-folha-ref-v2.webp
+- Rick: rick-folha-ref-v2.webp
+- Lira: lira-folha-ref.webp
+
+## Família e clã Orven
+- Kwame, pai do Rick (ex-Silas): pai-rick-folha-ref.webp
+- Mãe do Rick: mae-rick-folha-ref.webp
+- Pais do Endre: pais-endre-folha-ref.webp
+- Irmão do Endre: irmao-endre-folha-ref.webp
+- Elias Orven: elias-orven-folha-ref.webp e elias-orven-folha-dados.png
+- Mirela Orven: mirela-orven-folha-ref.webp e mirela-orven-folha-dados.png
+- Ryo Orven: ryo-orven-folha-ref.webp e ryo-orven-folha-dados.png
+- Clã Orven: orven-cla-folha-dados.webp
+- Família Orven: orven-familia-folha-dados.png e orven-familia-visual-ref.webp
+- Vila Orven: orven-vila-folha-dados.png e orven-vila-visual-ref.webp
+- Vale do clã: orven-cla-vale-visual-ref.webp
+- Brasão Orven: orven-brasao-ref.png
+
+## Ordem do Véu
+- Draxen: draxen-folha-ref-v2.webp e draxen-folha-dados.png
+- Selene: selene-folha-ref.webp
+- Tazz: tazz-folha-ref.webp
+- Kael: kael-folha-ref.webp
+- Rogar: rogar-folha-ref.webp
+- Varka: varka-folha-ref.webp
+- Lunara: lunara-folha-ref.webp
+- Oriel: oriel-folha-ref.webp
+- Padrão visual da Ordem: ordem-veu-padrao-ref.webp
+
+## Outros
+- Sobrevivente da ferrovia: sobrevivente-folha-ref.webp
+- Trabalhador/rapaz resgatado: trabalhador-folha-ref-v2.webp
