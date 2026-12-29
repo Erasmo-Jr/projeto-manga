@@ -34,4 +34,4 @@ Fonte oficial das folhas de personagem, clã e lugar. Antes de desenhar ou corri
 
 ## Outros
 - Sobrevivente da ferrovia: sobrevivente-folha-ref.webp
-- Trabalhador/rapaz resgatado: trabalhador-folha-ref-v2.webp
+- Trick (rapaz resgatado, nome dado pela Gabriela): trick-folha-ref.webp — 20 anos, 1,68 m
