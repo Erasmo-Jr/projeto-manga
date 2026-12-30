@@ -31,6 +31,7 @@ Fonte oficial das folhas de personagem, clã e lugar. Antes de desenhar ou corri
 - Lunara: lunara-folha-ref.webp
 - Oriel: oriel-folha-ref.webp
 - Padrão visual da Ordem: ordem-veu-padrao-ref.webp
+- Hierarquia da Ordem: ordem-hierarquia-folha-ref.webp
 
 ## Outros
 - Sobrevivente da ferrovia: sobrevivente-folha-ref.webp
