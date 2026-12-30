@@ -8,7 +8,7 @@ Fonte oficial das folhas de personagem, clã e lugar. Antes de desenhar ou corri
 - Lira: lira-folha-ref.webp
 
 ## Família e clã Orven
-- Kwame, pai do Rick (ex-Silas): pai-rick-folha-ref.webp
+- Kwame, pai do Rick (ex-Silas): kwame-folha-ref.webp (folha oficial do Kwame)
 - Mãe do Rick: mae-rick-folha-ref.webp
 - Pais do Endre: pais-endre-folha-ref.webp
 - Irmão do Endre: irmao-endre-folha-ref.webp
