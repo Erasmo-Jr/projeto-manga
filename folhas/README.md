@@ -40,3 +40,4 @@ Fonte oficial das folhas de personagem, clã e lugar. Antes de desenhar ou corri
 - Mundo — O Pulso (frequência que a Ordem controla): mundo-o-pulso-folha-ref.webp
 - Mundo — O Despertar (mar, piratas e pescadores): mundo-o-despertar-folha-ref.webp
 - Mundo — Os Poderes (individual, por personalidade): mundo-os-poderes-folha-ref.webp
+-   Mundo — As Fissuras: mundo-as-fissuras-folha-ref.webp
