@@ -37,3 +37,6 @@ Fonte oficial das folhas de personagem, clã e lugar. Antes de desenhar ou corri
 - Trick (rapaz resgatado, nome dado pela Gabriela): trick-folha-ref.webp — 20 anos, 1,68 m
 - Pano da Verdade (pano da Mirela, 3 enigmas, brasão costurado): pano-da-verdade-folha-ref.webp, pano-da-verdade-enigmas.webp, pano-da-verdade-traduzido.webp
 - Mundo — As Camadas (mundos sobrepostos, segredo dos Orven na Intermediária): mundo-as-camadas-folha-ref.webp
+- Mundo — O Pulso (frequência que a Ordem controla): mundo-o-pulso-folha-ref.webp
+- Mundo — O Despertar (mar, piratas e pescadores): mundo-o-despertar-folha-ref.webp
+- Mundo — Os Poderes (individual, por personalidade): mundo-os-poderes-folha-ref.webp
