@@ -36,3 +36,4 @@ Fonte oficial das folhas de personagem, clã e lugar. Antes de desenhar ou corri
 - Sobrevivente da ferrovia: sobrevivente-folha-ref.webp
 - Trick (rapaz resgatado, nome dado pela Gabriela): trick-folha-ref.webp — 20 anos, 1,68 m
 - Pano da Verdade (pano da Mirela, 3 enigmas, brasão costurado): pano-da-verdade-folha-ref.webp, pano-da-verdade-enigmas.webp, pano-da-verdade-traduzido.webp
+- Mundo — As Camadas (mundos sobrepostos, segredo dos Orven na Intermediária): mundo-as-camadas-folha-ref.webp
