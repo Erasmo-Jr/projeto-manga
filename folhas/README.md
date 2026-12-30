@@ -14,7 +14,7 @@ Fonte oficial das folhas de personagem, clã e lugar. Antes de desenhar ou corri
 - Irmão do Endre: irmao-endre-folha-ref.webp
 - Elias Orven: elias-orven-folha-ref.webp e elias-orven-folha-dados.png
 - Mirela Orven: mirela-orven-folha-ref.webp e mirela-orven-folha-dados.png
-- Ryo Orven: ryo-orven-folha-ref.webp e ryo-orven-folha-dados.png
+- Ryo Orven: ryo-orven-folha-ref.webp (folha oficial, 17 anos, 1,75 m, Âncora do Pulso) e ryo-orven-folha-dados.png
 - Clã Orven: orven-cla-folha-dados.webp
 - Família Orven: orven-familia-folha-dados.png e orven-familia-visual-ref.webp
 - Vila Orven: orven-vila-folha-dados.png e orven-vila-visual-ref.webp
