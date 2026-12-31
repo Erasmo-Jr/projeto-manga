@@ -12,7 +12,9 @@ Detalhe do mangá Immunis. O estado atual resumido fica em `~/memory/topics/immu
 
 ## Capítulos — estado em 28/12/2026
 
-Total publicado: Capítulo 1 (11) + 2 (8) + 3 (44) + 4 (40) + 5 (24) + 6 (49) = 176 páginas.
+
+
+Total publicado: Capítulo 1 (11) + 2 (8) + 3 (44) + 4 (40) + 5 (24) + 6 (49) = 176 páginas.  - **Atualização em 31/12/2026:** nova versão do Capítulo 5 publicada com 62 páginas em `Imagens/capitulo-5/` (novas páginas 1–52 + antigas 15–24 renumeradas como 53–62). O registro anterior, de 24 páginas, fica mantido como histórico.
 
 - **Capítulo 1** — 11 páginas publicadas em 26/12/2026: guarda reconhecendo Rick, Silas diante dos cartazes, Silas/Draxen/Tazz na sala da Ordem e trabalhador acordando no barco ligando ao Capítulo 6; correções nas páginas 2, 8 e 11 (Silas ordena a contenção sem assinatura, anel de Silas em tamanho normal em um dedo só, mesmo trabalhador resgatado da primeira aparição). Versão inicial substituída: 7 páginas (trabalhador da ferrovia que desperta ouvindo o mar, contenção da Ordem, entradas misteriosas de Lira, Endre e Rick, recompensas atualizadas, assinatura apagada e fissura no céu vista só por Lira), em `Imagens/capitulo-1/` (commit `5162773`). Páginas 1–2 refeitas para padronizar o número; primeiras versões genéricas das páginas 6–7 apagadas e refeitas com as referências reais. Página 7 refeita: Lira sozinha no barco, sem o trabalhador ao lado, Endre mais estiloso no cartaz (commit `38dd63d`). Página 4 refeita mais clara/intensa e aprovada como perfeita, braço de aço só no esquerdo do Endre (commit `7c95009`).
 - **Capítulo 2, "O Mundo sob o Véu"** — 8 páginas publicadas em `Imagens/capitulo-2/` (commit `1bfba94`) em 26/12/2026; página 8 corrigida antes da publicação para o Endre ter só o braço esquerdo de aço. Erasmo ainda não confirmou visualmente o capítulo no site após Ctrl+F5.
