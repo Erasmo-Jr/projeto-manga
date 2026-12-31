@@ -9,7 +9,7 @@ Fonte oficial das folhas de personagem, clã e lugar. Antes de desenhar ou corri
 
 ## Família e clã Orven
 - Kwame, pai do Rick (ex-Silas): kwame-folha-ref.webp (folha oficial do Kwame)
-- Mãe do Rick: mae-rick-folha-ref.webp
+- Amara, mãe do Rick: mae-rick-folha-ref.webp (folha oficial da Amara, 45 anos, 1,68 m, Cura — Raiz / Cura pela Terra)
 - Pais do Endre: pais-endre-folha-ref.webp
 - Irmão do Endre: irmao-endre-folha-ref.webp
 - Elias Orven: elias-orven-folha-ref.webp e elias-orven-folha-dados.png
